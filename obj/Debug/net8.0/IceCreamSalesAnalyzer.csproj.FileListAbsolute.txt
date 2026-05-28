@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\bin\Debug\net8.0\IceCreamSalesAnalyzer.exe
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\bin\Debug\net8.0\IceCreamSalesAnalyzer.deps.json
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\bin\Debug\net8.0\IceCreamSalesAnalyzer.runtimeconfig.json
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\bin\Debug\net8.0\IceCreamSalesAnalyzer.dll
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\bin\Debug\net8.0\IceCreamSalesAnalyzer.pdb
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\IceCreamSalesAnalyzer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\IceCreamSalesAnalyzer.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\IceCreamSalesAnalyzer.AssemblyInfo.cs
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\IceCreamSalesAnalyzer.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\IceCreamSalesAnalyzer.dll
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\refint\IceCreamSalesAnalyzer.dll
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\IceCreamSalesAnalyzer.pdb
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\IceCreamSalesAnalyzer.genruntimeconfig.cache
+C:\Users\HP\source\repos\IceCreamSalesAnalyzer\IceCreamSalesAnalyzer\obj\Debug\net8.0\ref\IceCreamSalesAnalyzer.dll
