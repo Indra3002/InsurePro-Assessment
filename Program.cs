@@ -101,3 +101,21 @@ namespace IceCreamSalesAnalyzer
     }
 }
 
+/*
+1) What was the most complex part of the assignment for you personally and why?
+The part I found a bit tricky was doing all the calculations without LINQ. 
+Since we couldn’t use built-in grouping functions, 
+I had to manually handle grouping using dictionaries and multiple loops, 
+especially for month-wise and item-wise aggregation. 
+It took some thinking to keep the logic clean.
+
+2) Describe a bug you expect to hit while implementing this and how you would debug it.
+One bug I was expecting was divide by zero during the growth percentage calculation, 
+especially when the previous month value is zero or missing. 
+To handle or debug it, I would print intermediate dictionary values and check month-wise data before doing the calculation to make sure the inputs are valid.
+
+3) Does your solution handle larger data sets without any performance implications?
+Yes, the solution should work for larger datasets because most of the operations are 
+based on dictionary lookups and single-pass loops. 
+So the time complexity is mostly linear, which keeps it reasonably efficient even when data grows.
+*/
